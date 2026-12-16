@@ -15,7 +15,7 @@ var main = function() {
 
     if(email === "") {
     	$('.email-error').text("Please enter your email address.");
-    }else if(email=="jesse.furmanek@gmail.com"){
+    }else if(email=="taken@example.com"){
 		$('.email-error').text("This email is already taken.");
 	}
 	
